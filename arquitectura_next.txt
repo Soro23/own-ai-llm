@@ -1,0 +1,217 @@
+==== TREE ====
+.
+├── arquitectura_next.txt
+├── Dockerfile
+├── eslint.config.mjs
+├── next.config.mjs
+├── next.config.ts
+├── next-env.d.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── public
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── next.svg
+│   ├── vercel.svg
+│   └── window.svg
+├── README.md
+├── src
+│   └── app
+│       ├── chat
+│       │   └── page.tsx
+│       ├── chat-api
+│       │   └── stream
+│       │       └── route.ts
+│       ├── favicon.ico
+│       ├── globals.css
+│       ├── layout.tsx
+│       └── page.tsx
+└── tsconfig.json
+
+7 directories, 22 files
+
+==== ROUTES ====
+
+==== API ====
+
+==== MIDDLEWARE ====
+./node_modules/next/dist/build/templates/middleware.js.map
+./node_modules/next/dist/build/templates/middleware.js
+./node_modules/next/dist/build/templates/middleware.d.ts
+./node_modules/next/dist/esm/build/templates/middleware.js.map
+./node_modules/next/dist/esm/build/templates/middleware.js
+
+==== SERVICES ====
+./node_modules/detect-libc/lib
+./node_modules/mdast-util-from-markdown/lib
+./node_modules/mdast-util-from-markdown/dev/lib
+./node_modules/unist-util-visit/lib
+./node_modules/@eslint/eslintrc/lib
+./node_modules/mdast-util-to-hast/lib
+./node_modules/vfile/lib
+./node_modules/vfile-message/lib
+./node_modules/doctrine/lib
+./node_modules/property-information/lib
+./node_modules/tinyglobby/node_modules/picomatch/lib
+./node_modules/micromark-util-subtokenize/lib
+./node_modules/micromark-util-subtokenize/dev/lib
+./node_modules/mdast-util-phrasing/lib
+./node_modules/micromark-extension-gfm-tagfilter/lib
+./node_modules/react-markdown/lib
+./node_modules/espree/lib
+./node_modules/parse-entities/lib
+./node_modules/remark-gfm/lib
+./node_modules/tsconfig-paths/lib
+./node_modules/tsconfig-paths/node_modules/json5/lib
+./node_modules/remark-parse/lib
+./node_modules/remark-stringify/lib
+./node_modules/ast-types-flow/lib
+./node_modules/mdast-util-mdx-expression/lib
+./node_modules/hast-util-whitespace/lib
+./node_modules/language-tags/lib
+./node_modules/typescript/lib
+./node_modules/picomatch/lib
+./node_modules/@tybys/wasm-util/lib
+./node_modules/mdast-util-mdx-jsx/lib
+./node_modules/mdast-util-gfm-task-list-item/lib
+./node_modules/levn/lib
+./node_modules/source-map-js/lib
+./node_modules/next/node_modules/postcss/lib
+./node_modules/next/dist/client/lib
+./node_modules/next/dist/next-devtools/dev-overlay/components/devtools-indicator/hooks
+./node_modules/next/dist/next-devtools/dev-overlay/hooks
+./node_modules/next/dist/build/webpack/loaders/resolve-url-loader/lib
+./node_modules/next/dist/lib
+./node_modules/next/dist/server/lib
+./node_modules/next/dist/shared/lib
+./node_modules/next/dist/esm/client/lib
+./node_modules/next/dist/esm/build/webpack/loaders/resolve-url-loader/lib
+./node_modules/next/dist/esm/lib
+./node_modules/next/dist/esm/server/lib
+./node_modules/next/dist/esm/shared/lib
+./node_modules/devlop/lib
+./node_modules/unified/lib
+./node_modules/axobject-query/lib
+./node_modules/eslint-scope/lib
+./node_modules/mdast-util-gfm-footnote/lib
+./node_modules/prelude-ls/lib
+./node_modules/argparse/lib
+./node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys/lib
+./node_modules/@typescript-eslint/scope-manager/dist/lib
+./node_modules/micromark-extension-gfm-strikethrough/lib
+./node_modules/micromark-extension-gfm-strikethrough/dev/lib
+./node_modules/micromark-extension-gfm-autolink-literal/lib
+./node_modules/micromark-extension-gfm-autolink-literal/dev/lib
+./node_modules/braces/lib
+./node_modules/sharp/lib
+./node_modules/ts-api-utils/lib
+./node_modules/micromark-extension-gfm-task-list-item/lib
+./node_modules/micromark-extension-gfm-task-list-item/dev/lib
+./node_modules/@img/sharp-linux-x64/lib
+./node_modules/@img/sharp-linuxmusl-x64/lib
+./node_modules/@img/sharp-libvips-linuxmusl-x64/lib
+./node_modules/@img/sharp-libvips-linux-x64/lib
+./node_modules/styled-jsx/lib
+./node_modules/unist-util-visit-parents/lib
+./node_modules/mdast-util-find-and-replace/lib
+./node_modules/aria-query/lib
+./node_modules/optionator/lib
+./node_modules/eslint-plugin-import/lib
+./node_modules/unist-util-stringify-position/lib
+./node_modules/mdast-util-gfm-autolink-literal/lib
+./node_modules/mdast-util-gfm-table/lib
+./node_modules/unist-util-position/lib
+./node_modules/ajv/lib
+./node_modules/mdast-util-to-markdown/lib
+./node_modules/eslint/lib
+./node_modules/eslint/lib/services
+./node_modules/eslint-plugin-jsx-a11y/lib
+./node_modules/mdast-util-gfm-strikethrough/lib
+./node_modules/tapable/lib
+./node_modules/esutils/lib
+./node_modules/estree-util-is-identifier-name/lib
+./node_modules/caniuse-lite/dist/lib
+./node_modules/prop-types/lib
+./node_modules/mdast-util-gfm/lib
+./node_modules/resolve/lib
+./node_modules/resolve/test/resolver/other_path/lib
+./node_modules/napi-postinstall/lib
+./node_modules/mdast-util-mdxjs-esm/lib
+./node_modules/micromark-extension-gfm-footnote/lib
+./node_modules/micromark-extension-gfm-footnote/dev/lib
+./node_modules/jsx-ast-utils/lib
+./node_modules/trough/lib
+./node_modules/micromark-core-commonmark/lib
+./node_modules/micromark-core-commonmark/dev/lib
+./node_modules/eslint-plugin-react/lib
+./node_modules/eslint-plugin-react/node_modules/resolve/lib
+./node_modules/eslint-plugin-react/node_modules/resolve/test/resolver/other_path/lib
+./node_modules/micromark-util-symbol/lib
+./node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys/lib
+./node_modules/html-url-attributes/lib
+./node_modules/cross-spawn/lib
+./node_modules/enhanced-resolve/lib
+./node_modules/eslint-import-resolver-typescript/lib
+./node_modules/micromark-extension-gfm-table/lib
+./node_modules/micromark-extension-gfm-table/dev/lib
+./node_modules/stringify-entities/lib
+./node_modules/type-check/lib
+./node_modules/mdast-util-to-string/lib
+./node_modules/eslint-visitor-keys/lib
+./node_modules/hast-util-to-jsx-runtime/lib
+./node_modules/jiti/lib
+./node_modules/micromark/lib
+./node_modules/micromark/dev/lib
+./node_modules/js-yaml/lib
+./node_modules/unist-util-is/lib
+./node_modules/postcss/lib
+./node_modules/remark-rehype/lib
+./node_modules/json5/lib
+./node_modules/@babel/generator/lib
+./node_modules/@babel/helper-module-imports/lib
+./node_modules/@babel/helper-module-transforms/lib
+./node_modules/@babel/helper-compilation-targets/lib
+./node_modules/@babel/helper-string-parser/lib
+./node_modules/@babel/core/lib
+./node_modules/@babel/helper-validator-option/lib
+./node_modules/@babel/helper-validator-identifier/lib
+./node_modules/@babel/code-frame/lib
+./node_modules/@babel/helpers/lib
+./node_modules/@babel/parser/lib
+./node_modules/@babel/traverse/lib
+./node_modules/@babel/traverse/lib/scope/lib
+./node_modules/@babel/traverse/lib/path/lib
+./node_modules/@babel/types/lib
+./node_modules/@babel/template/lib
+
+==== PACKAGE ====
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "nanoid": "^5.1.6",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
